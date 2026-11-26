@@ -1,0 +1,7 @@
+# Minimum versions. Replace with the exact output of `pip freeze` from the machine that produced the results.
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+oracledb>=2.0
+pymongo>=4.20
+h5py>=3.10

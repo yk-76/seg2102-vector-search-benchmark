@@ -1,0 +1,5 @@
+{
+  "query": "allowed",
+  "insert": "denied (OperationFailure)",
+  "delete": "denied (OperationFailure)"
+}

@@ -1,0 +1,14 @@
+sift/
+*.hdf5
+*.fvecs
+*.ivecs
+*.tar.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx

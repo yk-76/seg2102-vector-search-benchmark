@@ -1,0 +1,5 @@
+{
+  "query": "allowed",
+  "insert": "denied (ORA-41900: missing INSERT privilege on \")",
+  "delete": "denied (ORA-41900: missing DELETE privilege on \")"
+}
