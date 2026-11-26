@@ -28,6 +28,5 @@ Dynamic runs use search-effort 95 (Oracle) and numCandidates 200 (MongoDB); chan
 
 ## 5. Figures and report
     python make_figures.py
-    python build_report.py --repo https://github.com/<you>/<repo> --out Section5_Section6.docx
 build_report.py computes all numbers, winners, tables and figures from ./results and writes the finished Sections 5 and 6.
 Upload this folder (code + results CSVs) to a public GitHub repo and use its link above.
